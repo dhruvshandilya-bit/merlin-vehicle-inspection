@@ -4,7 +4,7 @@ import path from 'path'
 
 // Base path: served at a subpath on GitHub Pages (project site), root during local dev.
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/merlin-fleet-prototype/' : '/',
+  base: command === 'build' ? '/merlin-vehicle-inspection/' : '/',
   plugins: [react()],
   resolve: {
     alias: { '@': path.resolve(__dirname, './src') },
